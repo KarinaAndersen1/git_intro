@@ -1,1 +1,2 @@
 Karina Andersen
+andekari@oregonstate.edu
